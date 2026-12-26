@@ -1,16 +1,22 @@
-## Hi there 👋
+# Đỗ Quốc Trung
 
-<!--
-**DoQuocTrung06/DoQuocTrung06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Undergraduate Software Engineering student in the integrated 4+1 M.Sc. Computer Science program at Ton Duc Thang University (Ho Chi Minh City).  
+Focused on Backend, Microservices, PostgreSQL concurrency, and Data Systems. Currently seeking a Backend / Software Engineer Internship.
 
-Here are some ideas to get you started:
+- **Portfolio:** https://doquoctrung.pages.dev
+- **Resume (PDF):** https://doquoctrung.pages.dev/CV_Do_Quoc_Trung_Backend_Developer_Intern.pdf
+- **Email:** doquoctrung2k@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+
+- **[alacarte-hotpot-microservices](https://github.com/DoQuocTrung06/alacarte-hotpot-microservices)** — Restaurant management system built with FastAPI, RabbitMQ (Saga pattern), PostgreSQL, Docker, Prometheus, and Grafana.
+- **[Koin-ExpenseTracker](https://github.com/DoQuocTrung06/Koin-ExpenseTracker)** — Personal and group-fund tracker (Android/Java, Supabase, WebSocket, PostgreSQL `SELECT ... FOR UPDATE`, pessimistic locking).
+- **[dl-optimization-dry-bean-ettm1](https://github.com/DoQuocTrung06/dl-optimization-dry-bean-ettm1)** — MLP optimization and regularization benchmarks on UCI Dry Bean using PyTorch.
+- **[doquoctrung](https://github.com/DoQuocTrung06/doquoctrung)** — Personal portfolio built with React, TypeScript, and Tailwind CSS.
+
+## Core Stack
+
+- **Languages:** Python (FastAPI), SQL, Java (Android)
+- **Backend & Data:** Microservices / SOA, RESTful API, WebSocket, Webhook, RabbitMQ (Saga pattern), PostgreSQL, MySQL
+- **DevOps & Monitoring:** Docker, Docker Compose, Git, Postman, Prometheus, Grafana
+- **Machine Learning:** PyTorch, scikit-learn, MLP
