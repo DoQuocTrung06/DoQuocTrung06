@@ -4,7 +4,8 @@ Undergraduate Software Engineering student in the integrated 4+1 M.Sc. Computer 
 Focused on Backend, Microservices, PostgreSQL concurrency, and Data Systems. Currently seeking a Backend / Software Engineer Internship.
 
 - **Portfolio:** https://doquoctrung.pages.dev
-- **Resume (PDF):** https://doquoctrung.pages.dev/CV_Do_Quoc_Trung_Backend_Developer_Intern.pdf
+- **Resume (PDF):** https://doquoctrung.pages.dev/CV_Do_Quoc_Trung_Backend_Software_Engineer_Intern.pdf
+- **LinkedIn:** https://www.linkedin.com/in/doquoctrung
 - **Email:** doquoctrung2k@gmail.com
 
 ## Featured Projects
